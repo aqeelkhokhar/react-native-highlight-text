@@ -423,6 +423,10 @@ Issues and pull requests are welcome.
 - [Code of conduct](https://github.com/aqeelkhokhar/react-native-highlight-text/blob/main/CODE_OF_CONDUCT.md)
 - [Report a bug or request a feature](https://github.com/aqeelkhokhar/react-native-highlight-text/issues)
 
+## Author
+
+Built by [Aqeel Ahmad](https://aqeelahmad.dev/?ref=npm), a senior React Native engineer. Need help with a native module or a mobile app? [See my work](https://aqeelahmad.dev/work?ref=npm).
+
 ## License
 
 MIT
